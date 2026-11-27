@@ -1,8 +1,8 @@
 # The World in One Day — Friday 27 November 2026
 
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261127-7c3aed)](https://make.fun/c/news-image-20261127)
-[![competition](https://img.shields.io/badge/competition-news--image--20261127-blue)](https://make.fun/c/news-image-20261127)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/sagaevil530/news-image-20261127-entry/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/sagaevil530/news-image-20261127-entry/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 Entry for the make.fun competition
 [`news-image-20261127`](https://make.fun/c/news-image-20261127)
